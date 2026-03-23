@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Google Analytics 4",
+    "domainMatch": "analytics.google.com/g/collect",
+    "extractParams": ["tid", "en", "up.PPID"]
+  },
+  {
+    "name": "DoubleClick Ads",
+    "domainMatch": "securepubads.g.doubleclick.net",
+    "extractParams": ["iu_parts", "prev_iu_szs"]
+  },
+  {
+    "name": "Scorecard Research",
+    "domainMatch": "sb.scorecardresearch.com/b",
+    "extractParams": ["c1", "c2"]
+  }
+]
